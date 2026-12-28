@@ -1,3 +1,4 @@
+import Image from "next/image";
 export default function GivePage() {
   return (
     <main className="min-h-screen bg-background text-foreground pt-10 pb-20">
@@ -87,7 +88,7 @@ export default function GivePage() {
 
             <div className="flex items-center gap-5 bg-muted/40 p-5 rounded-2xl border border-border/50 hover:bg-muted/60 transition-colors">
               <div className="relative w-16 h-16 md:w-20 md:h-20 flex-shrink-0 rounded-full overflow-hidden border-2 border-white shadow-md ring-2 ring-primary/10">
-                <img src="/church/pastor.png" alt="Apostle Kaikede" className="object-cover w-full h-full" />
+                <Image src="/church/pastor.png" alt="Apostle Kaikede" fill sizes="80px" className="object-cover" />
               </div>
               <div>
                 <p className="font-bold text-xl text-foreground mb-1">Apostle Kaikede Olowo John Stephen</p>

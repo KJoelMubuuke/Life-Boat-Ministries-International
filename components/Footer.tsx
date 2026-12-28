@@ -33,10 +33,6 @@ export default function Footer() {
         </div>
         <div className="border-t border-border/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
           <p>&copy; {currentYear} Life Boat Ministries International. All rights reserved.</p>
-          <div className="flex gap-6">
-            <Link href="/privacy" className="hover:text-background transition-colors">Privacy Policy</Link>
-            <Link href="/terms" className="hover:text-background transition-colors">Terms of Service</Link>
-          </div>
         </div>
       </div>
     </footer>

@@ -24,7 +24,7 @@ export default function PastorCard() {
         </div>
 
         <p className="text-sm text-muted-foreground leading-relaxed italic">
-          "Raising, equipping, and sending believers into every sphere of life."
+          &ldquo;Raising, equipping, and sending believers into every sphere of life.&rdquo;
         </p>
       </div>
 

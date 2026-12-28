@@ -5,6 +5,21 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
+function NavLink({ href, children }: { href: string; children: React.ReactNode }) {
+  const isActive = usePathname() === href;
+  return (
+    <Link
+      href={href}
+      className={`relative py-2 text-base font-medium transition-colors duration-300 group ${isActive ? 'text-primary' : 'text-foreground/80 hover:text-primary'
+        }`}
+    >
+      {children}
+      <span className={`absolute bottom-0 left-0 h-0.5 bg-primary transition-all duration-300 ease-out ${isActive ? 'w-full' : 'w-0 group-hover:w-full'
+        }`} />
+    </Link>
+  );
+}
+
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -18,21 +33,6 @@ export default function Navbar() {
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
-
-  const NavLink = ({ href, children }: { href: string; children: React.ReactNode }) => {
-    const isActive = pathname === href;
-    return (
-      <Link
-        href={href}
-        className={`relative py-2 text-base font-medium transition-colors duration-300 group ${isActive ? 'text-primary' : 'text-foreground/80 hover:text-primary'
-          }`}
-      >
-        {children}
-        <span className={`absolute bottom-0 left-0 h-0.5 bg-primary transition-all duration-300 ease-out ${isActive ? 'w-full' : 'w-0 group-hover:w-full'
-          }`} />
-      </Link>
-    );
-  };
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled || isOpen ? 'glass shadow-sm py-3' : 'bg-transparent py-5'

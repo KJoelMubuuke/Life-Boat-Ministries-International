@@ -48,7 +48,7 @@ export default function Home() {
 
                 <h3 className="text-3xl font-serif font-bold mb-6 text-white">Our Mission</h3>
                 <p className="text-gray-300 leading-relaxed mb-8 italic text-lg border-l-2 border-primary/50 pl-4">
-                  "To go out to serve the hurting, encourage the broken, and lift high the name of Jesus in every area of life."
+                  &ldquo;To go out to serve the hurting, encourage the broken, and lift high the name of Jesus in every area of life.&rdquo;
                 </p>
 
                 <div className="grid grid-cols-2 gap-4">
@@ -131,7 +131,7 @@ export default function Home() {
             <div className="space-y-4 max-w-xl">
               <h3 className="text-2xl font-serif font-bold">Come As You Are</h3>
               <p className="text-muted-foreground">
-                There is no special dress code. Whether you're dressed up or casual, you are welcome here. Come expecting God to meet you, heal you, and speak to you.
+                There is no special dress code. Whether you&apos;re dressed up or casual, you are welcome here. Come expecting God to meet you, heal you, and speak to you.
               </p>
             </div>
             <Link

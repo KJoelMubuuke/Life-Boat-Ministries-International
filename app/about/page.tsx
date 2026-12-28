@@ -1,5 +1,4 @@
 import LeadershipCard from "@/components/LeadershipCard";
-import Image from "next/image";
 
 export default function AboutPage() {
   return (
@@ -39,7 +38,7 @@ export default function AboutPage() {
                 As a local church with a global vision, we are passionate about prayer, worship, the Word of God, and discipleship. We believe in nurturing strong families, raising godly leaders, and equipping believers to influence their communities, workplaces, and nations for Christ.
               </p>
               <p className="font-serif text-2xl md:text-3xl text-gray-900 italic border-l-4 border-primary pl-6 py-2">
-                "We exist to preach Christ and see lives changed spiritually, socially, and economically."
+                &ldquo;We exist to preach Christ and see lives changed spiritually, socially, and economically.&rdquo;
               </p>
             </div>
           </div>
@@ -105,7 +104,7 @@ export default function AboutPage() {
               </h2>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
                 <p className="text-xl font-medium text-gray-900 mb-4">
-                  "I Love My Church, I Support My Church"
+                  &ldquo;I Love My Church, I Support My Church&rdquo;
                 </p>
                 <p className="text-gray-600 leading-relaxed">
                   As a family of believers, we are intentionally focusing on key areas of growth and obedience this year. These focus areas help us live out our theme consistently.
