@@ -65,6 +65,7 @@ export default function ContactPage() {
                     id="name"
                     type="text"
                     name="name"
+                    required
                     placeholder="John Doe"
                     className="w-full bg-muted/30 border border-border px-5 py-4 rounded-xl text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all"
                   />
@@ -99,6 +100,7 @@ export default function ContactPage() {
                   id="message"
                   rows={5}
                   name="message"
+                  required
                   placeholder="Share your message or prayer request here..."
                   className="w-full bg-muted/30 border border-border px-5 py-4 rounded-xl text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all resize-none"
                 />
